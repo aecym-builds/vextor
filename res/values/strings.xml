@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Vextor</string>
+    <string name="service_label">Vextor (automation)</string>
+    <string name="service_description">Local automation service for UI inspection, taps, swipes, scrolling and text entry in apps.</string>
+    <string name="service_summary">Loopback-only automation bridge (no internet).</string>
+</resources>

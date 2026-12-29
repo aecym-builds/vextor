@@ -51,8 +51,27 @@ v4 was device-tested on Android: `test_v4.py` 20/20 PASS plus `expectGone`
 positive/negative and relay pending-result persistence across a force-stop and
 relaunch.
 
+
+## Build from source
+
+Requirements: JDK 17+, Android SDK platform `android-36` and build-tools
+`36.0.0-2` (`ANDROID_HOME` or `ANDROID_SDK` set).
+
+```bash
+KEYSTORE=/path/to/your.jks KS_PASS=yourpass KEY_ALIAS=youralias VERSION=4 bash build.sh
+```
+
+`build.sh` reads the signing password from `KS_PASS` or from an untracked
+`keystore/keystore-password` file. Output: `out/a11y-bridge-v4.apk`. Bring your
+own keystore — the release keystore is not in this repo.
+
+Source layout: `src/` (MainActivity + A11yService), `res/` (icons, strings,
+xml), `tools/a11y-client.py` (command-line API client), `AndroidManifest.xml`,
+`build.sh`.
+
 ## Repository contents
 
 - `apk/vextor-v4.0.apk` — signed release build
+- `src/`, `res/`, `tools/`, `AndroidManifest.xml`, `build.sh` — app source
 - `icon_vextor.png` — app icon master
 - Releases → `v4.0` — same APK as a direct download asset

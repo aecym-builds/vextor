@@ -1,0 +1,7 @@
+build/
+out/
+keystore/
+*.jks
+*.idsig
+keystore-password
+__pycache__/
